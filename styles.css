@@ -16,3 +16,8 @@ body {
 img {
     width: 100px;
 }
+
+.HERO {
+    background-image: url("images/torshov.jpg");
+    width: 720px;
+}
